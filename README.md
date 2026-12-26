@@ -30,7 +30,7 @@ I'm the creator of **[Focux Personal](https://focuxpersonal.com)**, a SaaS platf
 
 ### [Focux Personal](https://focuxpersonal.com)
 
-*Treine com dados. Evolua com inteligência.*
+*Quem treinou, quem pagou e quem sumiu.*
 
 </div>
 
@@ -87,9 +87,9 @@ flowchart LR
 ## GitHub activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/devmatheus1912/devmatheus1912/main/assets/activity-dark.svg?v=20261125" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/devmatheus1912/devmatheus1912/main/assets/activity-light.svg?v=20261125" />
-  <img width="100%" alt="7,200 contributions in the last year. Current streak 22 days, longest 29, 165 active days. Dart 54.7%, Java 38.0%, TypeScript 5.0%." src="https://raw.githubusercontent.com/devmatheus1912/devmatheus1912/main/assets/activity-dark.svg?v=20261125" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/devmatheus1912/devmatheus1912/main/assets/activity-dark.svg?v=20261226" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/devmatheus1912/devmatheus1912/main/assets/activity-light.svg?v=20261226" />
+  <img width="100%" alt="7,591 contributions in the last year. Current streak 7 days, longest 29, 187 active days. Dart 57.3%, Java 36.2%, TypeScript 4.4%." src="https://raw.githubusercontent.com/devmatheus1912/devmatheus1912/main/assets/activity-dark.svg?v=20261226" />
 </picture>
 
 ## Engineering philosophy
